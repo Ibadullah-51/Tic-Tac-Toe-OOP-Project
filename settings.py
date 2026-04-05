@@ -1,0 +1,5 @@
+# Game settings
+
+GRID_SIZE = 3
+WINDOW_SIZE = 300
+CELL_SIZE = WINDOW_SIZE // GRID_SIZE
